@@ -19,6 +19,7 @@
 - 🔧 Nas horas vagas, brinco com **Arduino** e **ESP32** — hardware também é código.
 - 🌱 Aprendendo **C++** para fechar o ciclo.
 - 📌 **Git** no fluxo diário para versionar cada experimento.
+- 💼 Hoje, estagiária em Desenvolvimento de Software na **Find.FM**, atuando também em projetos da **Antena 1**.
 
 <div align="center">
 
